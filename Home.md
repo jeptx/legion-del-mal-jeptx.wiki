@@ -4,4 +4,4 @@ Algún texto de relleno
 
 ## Subtítulo
 
-Wiki
+Wiki [contacto](https://github.com/jeptx/legion-del-mal-jeptx.wiki.git)
